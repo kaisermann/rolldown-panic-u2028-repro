@@ -1,0 +1,10 @@
+{
+  "name": "rolldown-panic-repro",
+  "type": "module",
+  "scripts": {
+    "build": "rolldown input.js -o dist/output.js --sourcemap"
+  },
+  "devDependencies": {
+    "rolldown": "^1.0.0-rc.3"
+  }
+}
